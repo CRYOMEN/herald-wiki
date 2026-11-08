@@ -1,6 +1,6 @@
 # Herald Project Wiki
 
-**Wiki & design documentation** for the game/story project *Herald*.
+This repository is a lore / worldbuilding wiki for the game/story *Herald*. 
 
 > **Project status:** Work in progress. The story, world, and documentation are still evolving. *Herald Wiki* is a living project and we’d love your input. Whether you want to suggest plot twists, flesh out a character, add to the bestiary, or fix a contradiction-your contributions are welcome. Open an issue or a pull request and join the story.
 

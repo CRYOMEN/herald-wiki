@@ -8,21 +8,21 @@ Rules for maintaining the wiki.
 
 | Folder | Contents |
 |---|---|
-| `Characters/` | Character sheets — identity, personality, backstory, relationships, abilities |
+| `Characters/` | Character sheets - identity, personality, backstory, relationships, abilities |
 | `Locations/` | Settlements, cities, planets, geography |
 | `Factions/` | Organizations and communities |
-| `Technology/` | All technologies — human and alien |
-| `Events/` | Full narrative events — dialogues, emotions, actions, scripts, cutscene details |
+| `Technology/` | All technologies - human and alien |
+| `Events/` | Full narrative events - dialogues, emotions, actions, scripts, cutscene details |
 | `Relationships/` | Relationship catalogs with research and historical context |
-| `Game/` | Game design — purpose, themes, gameplay systems, guides |
-| `Records/` | **Temporary** — raw notes, get processed then cleared |
-| `Ideas/` | **Temporary** — brainstorms, kept as creative reference |
+| `Game/` | Game design - purpose, themes, gameplay systems, guides |
+| `Records/` | **Temporary** - raw notes, get processed then cleared |
+| `Ideas/` | **Temporary** - brainstorms, kept as creative reference |
 
 ---
 
 ## File Naming
 
-Short Title Case names with spaces: `Alien Tech.md`, `Secret Organization.md`, `Jasmine's Kidnapping.md`. No underscores, no long names.
+Short Title Case names with spaces: `Alien Tech.md`, `Secret Organization.md`, `Jasmine's Kidnapping.md`.
 
 ---
 
@@ -30,15 +30,15 @@ Short Title Case names with spaces: `Alien Tech.md`, `Secret Organization.md`, `
 
 Each fact exists in **exactly one file**. Other files **link** to it.
 
-This is a hard structural rule, not a style preference. A duplicated fact is a wiki error even when it is rewritten in different words.
+This is a hard structural rule. A duplicated fact is a wiki error even when it is rewritten in different words.
 
 - **Between files:** don't copy info, link to the authoritative source
 - **Within files:** don't restate the same fact in multiple sections
 - **Paraphrase still counts as duplication:** if two passages communicate the same fact, one of them must be removed or reduced to a link
 - **Partial restatement still counts:** don't repeat a shorter version of a fact that is already defined elsewhere
 - **Category boundaries matter:** a file may name and link to a related fact, but must not explain facts that belong to another category
-- **When removing a duplicate:** before deleting, check that the remaining instance contains ALL details from the one being removed. If the duplicate has any unique details — transfer them first, then delete. Deduplication must never cause information loss.
-- **Same words ≠ same fact:** The same information used for a different purpose is NOT duplication. Before deduplicating, ask: does this text serve the same purpose in both places? If the purposes differ — it's not a duplicate, even if the words are identical.
+- **When removing a duplicate:** before deleting, check that the remaining instance contains ALL details from the one being removed. If the duplicate has any unique details - transfer them first, then delete. Deduplication must never cause information loss.
+- **Same words ≠ same fact:** The same information used for a different purpose is NOT duplication. Before deduplicating, ask: does this text serve the same purpose in both places? If the purposes differ - it's not a duplicate, even if the words are identical.
 
 ### Duplication Examples
 
@@ -48,7 +48,7 @@ This is a hard structural rule, not a style preference. A duplicated fact is a w
 
 ### Relationships
 
-Relationships are **bidirectional** — they don't belong to one character.
+Relationships are **bidirectional** - they don't belong to one character.
 
 ### Events as Full Narratives
 
