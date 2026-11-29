@@ -32,7 +32,7 @@ As the assistant activates the awakening procedure, the enemy begins blasting th
 
 The impact damages the area where the hibernation capsule, the awakening system, and lines tied to the [Life-Support Matrix](../Technology/Alien Tech.md) converge. After 2000 years, the ancient systems were already fragile. The damaged control path sends an emergency awakening request through the Thermal Conversion Module (TCM).
 
-The capsule needs rapid stabilization energy to restore life functions to both the living suit and the alien himself. The broken control logic misreads the surrounding environment as an available energy reserve. Over the next roughly 15 minutes, TCM pulls heat with escalating force while the capsule concentrates energy around the pod.
+The capsule needs rapid stabilization energy to restore life functions to both the living suit and the alien himself. The broken control logic misreads the surrounding environment as an available energy reserve. Over the next roughly 15 minutes, TCM pulls heat with escalating force while the capsule concentrates energy around the pod. The search for energy reaches deep underground: the system finds heat in the hot depths of the Earth, and most of the absorbed energy comes from there.
 
 ## The Freezing Begins
 
@@ -79,7 +79,7 @@ News of the anomaly spreads worldwide: a freezing hurricane in the middle of the
 
 ### Herald's Reappearance
 
-After 12 days, the capsule reappears in the middle of a huge metropolis. A deafening sonic boom occurs, blowing out windows in a large radius. The capsule crashes into the ground, breaking through the sewage system and creating a crater.
+After 12 days, the capsule reappears in the middle of a huge metropolis. For the alien inside it, these 12 days pass in a single instant. A deafening sonic boom occurs, blowing out windows in a large radius. The capsule crashes into the ground, breaking through the sewage system and creating a crater. The world first takes the fall for an asteroid impact. This version is quickly abandoned: an asteroid would have caused far greater destruction. The fall becomes the second worldwide sensation.
 
 The alien manages to hide in the sewers. To cover his tracks as best they could, the assistant initiates the capsule's biomass decomposition process-it melts and drains into the sewer system, leaving only a frame behind in the crater for authorities to discover.
 

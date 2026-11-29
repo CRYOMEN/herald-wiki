@@ -11,7 +11,7 @@
 
 ## 2. Creation mechanics
 
-Creatures are created by the Herald’s [Living Suit](../Technology/Alien Tech.md), which can sample local DNA and produce new species. For full technical details on creation mechanics, energy costs, and biomass decomposition, see [Alien Technology](../Technology/Alien Tech.md).
+Creatures are created by the Herald’s [Living Suit](../Technology/Alien Tech.md), which can sample local DNA and produce new species. For full technical details on creation mechanics, energy costs, and tissue dissociation, see [Alien Technology](../Technology/Alien Tech.md).
 
 ## 3. Physical and behavioral traits
 
@@ -24,7 +24,7 @@ Creatures are created by the Herald’s [Living Suit](../Technology/Alien Tech.m
 
 ## 4. Mortality and reproduction
 
-- **Immortality:** None of the bestiary creatures (human–animal hybrids, unicorns, pegasus, etc.) are immortal. They age and die. Because they are artificial constructs of the suit, when they die they decompose incredibly rapidly into a kind of biomass fluid — they revert back to their base proteins, leaving only biomass and no skeletons. This is why no hybrid skeletons are ever found in the archaeological record. For the technical explanation, see [Alien Technology — Biomass Decomposition](../Technology/Alien Tech.md).
+- **Immortality:** None of the bestiary creatures (human–animal hybrids, unicorns, pegasus, etc.) are immortal. They age and die. After death, their bodies undergo [catastrophic tissue dissociation](../Technology/Alien Tech.md#14-imperfections).
 - **Life expectancy:** Varies by form; not specified per type.
 - **Reproduction:** They can reproduce only with humans (copulation). Pregnancy from them is rare but possible. The hybrids were genetically compatible with humans. This was because their DNA was partly sampled from humans, so they already shared human genetic material. Offspring are the same hybrid type (e.g. minotaur begets minotaur). Offspring grow relatively quickly compared to humans.
 - **Population:** In the settlement (2070), very few monsters live among people, but they exist; all such species survived to the present through reproduction with humans. In big cities in some countries.

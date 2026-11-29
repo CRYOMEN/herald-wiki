@@ -26,11 +26,13 @@
 
 ## 4. Backstory
 
-- **Origin:** Military development — designed to spy and scout the enemy. A hybrid of a real dolphin and synthetic materials.
+- **Origin:** Military development — a prototype of the [Urashima Program](../Technology/Urashima Program.md), designed to spy and scout the enemy. He was once an ordinary dolphin; the program modified his brain, and his mind and the AI merged into a single personality.
 - **Key past events:**
+  - Remembered much of his former life; these memories led him to escape from the program
   - Disabled and thrown away on a junkyard (reason unknown)
   - By accident, resumed operation on his own
   - Improved his own specifications after reactivation
+  - After his escape, his teleportation once triggered by chance; he analyzed the incident and worked out the condition for controlling it by trial and error
   - Current tasks and allegiances are unknown
 - **Ties to the world:** Originally part of the military-industrial complex. Now operating independently.
 
@@ -55,5 +57,5 @@
 - **Archetype (optional):** Military unit; the unknown variable.
 
 ## 8. References
-![Doll-Phin-B1.png](../Media/Doll-Phin-B1.png)
-![Doll-Phin-AI-Generated.png](../Media/Doll-Phin-AI-Generated.png)
+![Doll-Phin-B1.png](../../Media/Images/Doll-Phin-B1.png)
+![Doll-Phin-AI-Generated.png](../../Media/Images/Doll-Phin-AI-Generated.png)
