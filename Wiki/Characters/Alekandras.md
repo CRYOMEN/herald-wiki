@@ -33,7 +33,7 @@
   - **The Living Suit's true cost:** Without it, he would live only 150–170 years like any other member of his species. The suit grants him millennia, and the price is watching everyone he loves die.
   - **Isolation in 2070:** After waking in 2070, he does not know that the hybrid species he created survived the millennia and still exist in hiding. He believes he is completely alone: his homeworld is dying or dead, his followers are gone, and he has no idea his "children" are still out there.
   - **Love as survival mechanism:** Over 3,000 years, he has fallen in love only ~25 times (*see [Alekandras' 25 Women](../Relationships/Alekandras Soulmates.md)*). The intervals between loves grow longer with each loss: first 5 years of grief, then 15, then 20, then 50, then 100, then 200... Each death adds weight. Each new love requires greater courage. By 2070, he carries the memory of dozens of lifetimes' worth of war, death, and lost intimacy—a burden no therapy can address.
-  - **Accidental discovery:** The suit's neurochemical resonance recharging mechanism — where emotional intimacy converts into energy — was discovered by accident when Alekandras fell in love with his first Egyptian partner. See [Alien Technology](../Technology/Alien Tech.md) for full technical details.
+  - **Accidental discovery:** He learned of the suit's [special energy recharge](../Technology/Alien Tech.md#13-capabilities) when he fell in love with his first Egyptian partner: intense physical and emotional intimacy gave the suit a small trickle of this energy, observed only when the feeling is mutual. It came as a great surprise, since he had not known the suit had such a capability.
 - **Notable habits:** TBD.
 
 ## 4. Backstory
@@ -96,7 +96,7 @@
 
 - **Skills:** All capabilities are channelled through the **Living Suit** — great strength, flight, attack (claws, tail, horns), armoured form, long lifespan, high intelligence, and speech.
 - **Weapons / gear:** None (no human tech). The Living Suit is his only weapon and tool.
-- **Special capabilities:** Life-form creation, self-modification, biomass decomposition. See [Alien Technology](../Technology/Alien Tech.md) and [Bestiary](Bestiary.md) for details.
+- **Special capabilities:** See [Alien Technology](../Technology/Alien Tech.md).
 
 ## 7. Story usage
 
@@ -106,7 +106,7 @@
   - *2070 AD era:* Messenger from his dying civilization; must find allies and deliver his warning
   - *Overall arc:* Hide, recover, find allies, deliver the message, confront both old enemies and new organizations
 - **Possible arcs:**
-  - Discovery of hidden suit functions (including the neurochemical resonance mechanism)
+  - Discovery of unknown suit functions (including the special energy recharge)
   - Conflict with the [Secret Organization](../Factions/Secret Organization.md)
   - Reunion with old friend [Arturas](Arturas.md)
   - First signs that the cosmic threat to Earth is imminent

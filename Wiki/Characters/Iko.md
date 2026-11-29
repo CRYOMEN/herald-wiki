@@ -46,5 +46,5 @@
 
 - **Appearances:** Everywhere.
 - **Plot function:** The suit owner's right hand.
-- **Possible arcs:** Her knowledge of the suit's hidden functions. Her bond with the settlement survivors. Her role as guide in the 2070 world.
+- **Possible arcs:** Her knowledge of the suit's unknown functions. Her bond with the settlement survivors. Her role as guide in the 2070 world.
 - **Archetype (optional):** Faithful companion; mentor / advisor.

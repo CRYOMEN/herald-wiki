@@ -12,31 +12,32 @@ See [Human Technology](Human Tech.md) for a comparison with human technology.
 ### 1.1 Nature and appearance
 
 - The Living Suit is a **living organism** - a **symbiotic exoskeleton** that is alive and functions as an additional body. It is a massive genetically engineered creature that the occupant rides inside of. The alien sits inside it; what people see is the suit's distinctive outward form.
-- **Origin and development:** The Living Suit is the most advanced bioengineering product of the alien homeworld. It was constructed in haste as part of an emergency response to the cosmic threat — not all of its functions and capabilities were fully understood or documented by its creators. Some mechanisms were discovered only through usage. The suit has the appearance of a **dragon** — a massive, imposing creature with armored skin, multiple limbs, and a prominent head with massive jaw.
+- **Origin and development:** The Living Suit is the most advanced bioengineering product of the alien homeworld. It was constructed in haste as part of an emergency response to the cosmic threat — not all of its functions and capabilities were fully understood or documented by its creators. Those important for the mission were recorded; the rest remain unknown. Some mechanisms were discovered only through usage.
 - **Connection interface:** The occupant controls the suit through a **neural interface** - they literally share a nervous system. The owner and suit function as **one**: the occupant feels through the suit's body directly, with full sensorimotor feedback. (Injury, exhaustion, or overload can propagate across the link.)
 - **Typical form:** Imposing, non-humanoid - powerful build, roughly 2.4 meters tall, multiple limbs (often four, sometimes two), prominent head and massive jaw, thick armored skin. Morphology varies by herald.
 - **Variation between suits:** Different heralds have suits that differ in shape and look. Some variants have flight capability; others use different technology to move or fly.
-- **Self-modification:** Suits can self-modify within certain limits. For example, the occupant can change the suit's configuration by growing or removing wings and limbs, e.g. reducing appendages to move on four limbs only. Self-modification is slow. The suit is a living organism, so every change builds or dismantles living tissue cell by cell, much like mutation. Growing a pair of wings takes a long time, and removing them takes a long time again.
-- **Inherited self-modification:** In rare cases, a hybrid created by the suit inherits part of the self-modification ability together with its limitations.
 
 ### 1.2 Power and maintenance
 
 - **Energy source:** The exoskeleton eats - it has a mouth and a full digestive system. It requires caloric intake, consuming organic matter (plants, animals, whatever is available). The suit uses this to heal and repair itself. The food is converted into energy, building blocks for cells, and waste, going from being ground in the mouth to being broken down in the stomach and absorbing nutrients (glucose, amino acids, and fatty acids) into the bloodstream through the small intestine. Undigested waste is converted into feces in the large intestine and eliminated from the body. The entire process takes 2 to 5 days.
 - **Special energy:** A separate "special" energy is used for creating life forms (bestiary) and maintaining critical life functions. This energy is **essential for the survival of the alien occupant** — without it, the alien would die. The special energy powers not only the creation of beasts but also flight and other advanced capabilities. Creating beasts consumes this energy, and it is very hard to recharge. Depletion of this energy is a main reason the protagonist enters hibernation; he plans to wake around 2200 and use the remainder to help counter the cosmic threat.
-- **Neurochemical resonance function:** Intense physical and emotional intimacy can create a neurochemical feedback loop that the suit can harvest for a small trickle of "special energy", but only when the love is mutual. The bioelectric output of a profound mutual emotional and physical connection provides this energy - love is, in a strict bioelectric sense, a battery. **Note:** This recharging mechanism was **discovered accidentally** by Alekandras when he fell in love with an Egyptian woman and she loved him in return. The mutual love between them created a neurochemical resonance that the suit unexpectedly absorbed, converting emotional and physical connection into usable energy. This discovery was a profound surprise to Alekandras — he had not known the suit possessed this capability, as it was one of the unknown functions not documented by the suit's creators.
 
 ### 1.3 Capabilities
 
 - **Life-form creation:** The suit is a mobile laboratory - a genetic synthesizer. It can sample DNA from the local environment and create new viable life forms. It can replicate a creature it has observed, or combine DNA (e.g. dog + cow + other elements, or adding wings) to create hybrids. It functions as a mobile laboratory for mixing DNA and creating new species. Creating these beings consumes the suit's special energy (see above).
+- **Self-modification:** Within certain limits, the occupant can reshape the suit by growing or removing wings and limbs, e.g. reducing its appendages to move on all fours. The process is slow: every change builds or dismantles living tissue cell by cell, much like mutation, so a pair of wings takes a long time to grow, and as long again to remove.
+- **Special energy recharge (unknown function):** Replenishes the suit's reserve.
+- **Teleportation (unknown function):** Movement outside space and time.
 
-### 1.4 Biomass decomposition
+### 1.4 Imperfections
 
-- Artificially created life forms (e.g. monsters) decompose quickly after death, leaving biomass - they revert back to their base proteins. This is why no skeletons are ever found. It is a self-cleaning mechanism built into the genetic constructs.
+- **Catastrophic tissue dissociation:** Artificially created constructs and life forms (e.g. monsters) after death decompose incredibly rapidly into a kind of biomass fluid - they revert back to their base proteins, leaving only biomass and no flesh or skeletons. This is why no signs of alien-tech life are ever found in the archaeological record.
+- **DNA impurity:** The suit may leave traces of its own abilities in its creations. As a result, in rare cases a hybrid inherits certain unplanned capabilities of its creator along with their limitations.
 
 ### 1.5 Suit assistant
 
-- The suit does not operate alone; it has an **assistant**. This is a standard feature of all alien suits. See [Iko](../Characters/Iko.md) character sheet for example.
-- **Nature:** The assistant is alive and sentient - it can think, has fears, worries, emotions, possesses and can acquire knowledge, and can speak. Functions as a biological drone.
+- Every alien suit has an **assistant** as a standard feature, so it never operates alone.
+- **Nature:** Alive and sentient: it thinks, has fears, worries, and emotions, holds and acquires knowledge, and speaks. Functions as a biological drone.
 - **Role:** Takes measurements of the suit; can **detach** and act as a separate unit. Teaches the alien; knows a lot about technology.
 - **Loyalty:** Always 100% loyal to whoever is currently inside the suit.
 
