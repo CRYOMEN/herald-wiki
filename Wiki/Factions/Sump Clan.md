@@ -10,7 +10,7 @@ The clan is a single species with strong differences between individuals. Its me
 
 ## Way of Life
 
-The clan lives as a savage tribe. It has no advanced technology and uses spears and bows. Its huts are built from bones, rags, and the hides of underground animals. The clan eats whatever it catches in the sewers, such as rats. Cutting off one's own limbs is part of the clan's internal culture.
+The clan lives as a savage tribe. It has no advanced technology and uses spears and bows. Its huts are built from bones, rags, the hides of underground animals, and human skin. The clan eats whatever it catches in the sewers, such as rats. Cutting off one's own limbs is part of the clan's internal culture.
 
 ## Related
 

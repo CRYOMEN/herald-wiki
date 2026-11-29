@@ -57,5 +57,5 @@
 - **Archetype (optional):** Military unit; the unknown variable.
 
 ## 8. References
-![Doll-Phin-B1.png](../Media/Doll-Phin-B1.png)
-![Doll-Phin-AI-Generated.png](../Media/Doll-Phin-AI-Generated.png)
+![Doll-Phin-B1.png](../../Media/Images/Doll-Phin-B1.png)
+![Doll-Phin-AI-Generated.png](../../Media/Images/Doll-Phin-AI-Generated.png)

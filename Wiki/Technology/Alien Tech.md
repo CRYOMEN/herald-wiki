@@ -31,7 +31,7 @@ See [Human Technology](Human Tech.md) for a comparison with human technology.
 
 ### 1.4 Imperfections
 
-- **Catastrophic tissue dissociation:** Artificially created constructs and life forms (e.g. monsters) after death decompose incredibly rapidly into a kind of biomass fluid - they revert back to their base proteins, leaving only biomass and no flesh or skeletons. This is why no signs of alien-tech life are ever found in the archaeological record.
+- **Catastrophic tissue dissociation:** After death, the cells of artificially created constructs and life forms (e.g. monsters) can no longer hold on to one another, and their bodies fall apart incredibly rapidly into a kind of biomass fluid, leaving no flesh or skeletons. This is why no signs of alien-tech life are ever found in the archaeological record.
 - **DNA impurity:** The suit may leave traces of its own abilities in its creations. As a result, in rare cases a hybrid inherits certain unplanned capabilities of its creator along with their limitations.
 
 ### 1.5 Suit assistant

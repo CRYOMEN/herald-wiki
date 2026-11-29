@@ -51,4 +51,4 @@
 - **Archetype (optional):** Unseen terror; unlikely guide.
 
 ## References
-![Stalker-AI-Gen.png](../Media/Stalker-AI-Gen.png)
+![Stalker-AI-Gen.png](../../Media/Images/Stalker-AI-Gen.png)
