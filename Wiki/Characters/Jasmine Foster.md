@@ -6,7 +6,7 @@
 - **Alias(es):** Scarlett (stage name at the nightclub; used to remain anonymous)
 - **Type:** Human
 - **Role:** Main character.
-- **Demographics (optional):** 21 years old in 2070. Female. College student. Moonlights as a nightclub dancer.
+- **Demographics (optional):** 20 years old in 2070. Female. College student. Moonlights as a nightclub dancer.
 
 ## 2. Physical
 
