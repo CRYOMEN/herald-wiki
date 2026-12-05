@@ -42,8 +42,8 @@ This research was conducted with AI assistance for initial identification, sourc
 | 21 | **Scythian Princess** | ~400-350 BCE | ~45 | Ptolemaic | Warrior |
 | 22 | **Elissa (Dido)** | ~814-759 BCE | ~40 | Ptolemaic | Founder of Carthage |
 | 23 | **Amanirenas** | ~60-10 BCE | ~35 | Roman Threat | Kandake of Nubia |
-| 24 | **Iras** | ~70-30 BCE | ~50-40 | Ptolemaic | Scandinavian Slave |
-| 25 | **Cleopatra VII** | 69-30 BCE | ~30-25 | Before Hibernation | Last Pharaoh |
+| 24 | **Iras** | ~68 BCE - WIP | ~50-40 | Ptolemaic | Scandinavian Slave |
+| 25 | **Cleopatra VII** | [see card](../Characters/Cleopatra VII.md) | ~30-25 | Before Hibernation | Last Pharaoh |
 
 
 ---
@@ -546,18 +546,18 @@ Nubia/Kush, 1st century BCE. Kandake (warrior-queen) who led resistance against 
 ---
 
 ### 24. Iras
-**Lifespan:** ~70-30 BCE
+**Lifespan:** ~68 BCE - WIP
 **Date with Alekandras:** ~50-40 BCE
 **Period:** Late Ptolemaic
 
 **Circumstances of Meeting:**
-Scandinavian woman enslaved at Cleopatra VII's court. Cleopatra presented her to Alekandras (Amun-Ra) as a great sacrifice — a very valuable gift, because her unusual appearance (blonde, refined, beautiful, white-skinned) was unique in the region. The exoskeleton eats living things for energy, and Cleopatra gave her as food for the god. He could have simply consumed her. Instead, he treated her indifferently at first, then developed feelings for her.
+Scandinavian slave who served Cleopatra VII. While still a princess, Cleopatra presented her to Alekandras (Amun-Ra) as a great sacrifice - a very valuable gift, because her unusual appearance (blonde, refined, beautiful, white-skinned) was unique in the region. The exoskeleton eats living things for energy, and Cleopatra gave her as food for the god. He could have simply consumed her. Instead, he treated her indifferently at first, then developed feelings for her.
 
 **Integration into Lore:**
 Last love before hibernation. Her free northern spirit, unbroken even by slavery, captivated Alekandras — in her he saw a reflection of his own struggle for freedom of choice. She and the dragon fell in love and had an intimate relationship. Alekandras' passing from Iras's life was a great shock to her. Her love for the alien was so strong that she couldn't accept such a loss.
 
 **Connection to Real Events:**
-Alexandria, 1st century BCE. Scandinavian slave brought to Cleopatra VII's court.
+Alexandria, 1st century BCE. Scandinavian slave brought to the court of Ptolemy XII.
 
 **Sources:**
 - Heralds-Wiki: ../../herald-wiki/Characters/Iras.md
@@ -566,7 +566,7 @@ Alexandria, 1st century BCE. Scandinavian slave brought to Cleopatra VII's court
 ---
 
 ### 25. Cleopatra VII
-**Lifespan:** 69-30 BCE
+**Lifespan:** see [Cleopatra VII](../Characters/Cleopatra VII.md)
 **Date with Alekandras:** ~30-25 BCE
 **Period:** Before Hibernation
 
