@@ -30,7 +30,7 @@ This research was conducted with AI assistance for initial identification, sourc
 | 9 | **Sobekneferu** | ~1806-1802 BCE | ~2000 | Middle Kingdom | Pharaoh |
 | 10 | **Snake Goddess Priestess** | ~1600-1450 BCE | ~1780 | Middle Kingdom | Oracle of Crete |
 | 11 | **Ahhotep I** | ~1560-1530 BCE | ~1560 | New Kingdom | Warrior Queen |
-| 12 | **Hatshepsut** | ~1507-1458 BCE | ~1340 | Amarna Period | Pharaoh |
+| 12 | **Hatshepsut** | [see card](../Characters/Hatshepsut.md) | ~1340 | New Kingdom, 18th Dynasty | Pharaoh |
 | 13 | **Tiye** | ~1398-1338 BCE | ~1120 | Late Period | Great Royal Wife |
 | 14 | **Nefertiti** | ~1370-1330 BCE | ~900 | 3rd Intermediate | Queen-Reformer |
 | 15 | **Ankhesenamun** | ~1348-1322 BCE | ~680 | Late Period | Wife of Tutankhamun |
@@ -287,24 +287,27 @@ Her military trophies included "strange golden weapons"—possibly a gift from A
 ---
 
 ### 12. Hatshepsut
-**Lifespan:** ~1507-1458 BCE
+**Lifespan:** see [Hatshepsut](../Characters/Hatshepsut.md)
 **Date with Alekandras:** ~1340 BCE
-**Period:** Amarna Period (preceding)
+**Period:** New Kingdom, 18th Dynasty
 
 **Circumstances of Meeting:**
-The greatest female pharaoh, who ruled for 22 years. Alekandras was her "secret advisor," helping in governance. She bore the title **wife of God Amun** — the most important religious title of the high priestess, closely connected with the cult of Amun and Amun-Ra in Thebes. Under his guidance and using his power, she ascended to the throne around 1478 BC. Through the dual connection of being the daughter of Amun-Ra and the wife of God Amun, she acted both as the earthly embodiment of God's will and as a key figure of his cult, which made the alliance between the pharaoh and the Theban priesthood as close as possible.
+The greatest female pharaoh, who reigned for nearly twenty years. Alekandras was her "secret advisor," helping in governance. She bore the title **God's Wife of Amun**, tied to her role in the temple of Amun-Ra in Thebes. Under his guidance and using his power, she became king around 1473 BC. Through the dual connection of being the daughter of Amun-Ra and the wife of God Amun, she acted both as the earthly embodiment of God's will and as a key figure of his cult, which made the alliance between the pharaoh and the Theban priesthood as close as possible.
 
 **Integration into Lore:**
-Secret advisor and ally. Helped plan the expedition to Punt — their relationship became the legend of a goddess born from a sacred serpent. She dedicated her mortuary temple at **Deir el-Bahari** specifically to Amun-Ra, emphasizing her special relationship with this god.
+Secret advisor and ally. Helped plan the expedition to Punt. The main sanctuary of her mortuary temple at **Deir el-Bahari** belongs to Amun-Ra, emphasizing her special relationship with this god.
 
 **Connection to Real Events:**
-18th Dynasty, reign ~1479-1458 BCE. Expedition to Punt, construction of Deir el-Bahari temple.
+18th Dynasty. Expedition to Punt in year 9 of her reign, construction of Deir el-Bahari temple.
 
 **Sources:**
 - Heralds-Wiki: ../../herald-wiki/Characters/Hatshepsut.md
-- Egypt Monuments: https://egymonuments.gov.eg/en/archaeological-sites/deir-al-bahari/
-- Wikipedia: https://en.wikipedia.org/wiki/Hatshepsut
-- Britannica: https://www.britannica.com/biography/Hatshepsut
+- The Met, list of rulers of ancient Egypt: https://www.metmuseum.org/toah/hd/phar/hd_phar.htm
+- The Met, Seated Statue of Hatshepsut: https://www.metmuseum.org/art/collection/search/544450
+- The Met, Model of the Temple of Hatshepsut at Deir el-Bahri: https://www.metmuseum.org/essays/2012-139-hatshepsut-model
+- Roehrig (ed.), Hatshepsut: From Queen to Pharaoh, The Metropolitan Museum of Art, 2005: https://www.metmuseum.org/met-publications/hatshepsut-from-queen-to-pharaoh
+- Ministry of Tourism and Antiquities of Egypt, Temple of Hatshepsut: https://egymonuments.gov.eg/en/monuments/hatshepsut-temple
+- PCMA, University of Warsaw, Deir el-Bahari: https://pcma.uw.edu.pl/2018/01/05/deir-el-bahari/
 
 ---
 
