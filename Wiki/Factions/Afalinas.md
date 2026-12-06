@@ -6,13 +6,13 @@ Afalinas are a unique type of being — an afalina can be a person, an animal, o
 
 ## 2. Abilities
 
-- **Mental sensitivity:** Extremely mentally sensitive. In some cases, afalinas can read minds.
+- **Mental sensitivity:** Extremely mentally sensitive. Mind reading is a very rare gift: only a few afalinas have it, and even they read minds only in exceptional situations.
 - **Bond with masters:** Afalinas bond closely with their masters, forming deep connections. They serve as beasts of love and power.
-- **Value:** Afalinas are extremely valuable in the underground world for their abilities. Whoever owns them gains a great deal of power.
+- **Value:** A trained afalina is a high-value asset in the underground world. Whoever owns one gains a great deal of power and can strengthen it further through the afalina's abilities. Humans and beastfolk often buy or take an afalina hoping it has the gift of mind reading, but even without the gift an afalina gives its owner very high status in beastfolk culture.
 
 ## 3. Training and mentorship
 
-Training and mentoring afalinas is a recognized profession in the underground community. Over thousands of years, afalina mentorship became prestigious, elite, and dangerous. It requires an intuitive sense for their subtle nature, dependence, power, desire, and psyche. Not every beastperson has the skills and knowledge needed for this work. The [Lizardman](../Characters/Lizardman.md) is the most famous and skilled afalinas trainer; see his [character sheet](../Characters/Lizardman.md) for details on his abilities and background.
+Training and mentoring afalinas is a recognized profession in the underground community. Afalinas are relatively new to the community: it discovered the afalina trait in some living beings in 2000. Since then, afalina mentorship has become prestigious, elite, and dangerous. A trainer must understand afalinas' nature, desires, abilities, fears, and needs. Trainers can be beastfolk or ordinary humans, but not everyone has the skills and knowledge needed for this work. The [Lizardman](../Characters/Lizardman.md) is the most famous and skilled afalinas trainer; see his [character sheet](../Characters/Lizardman.md) for details on his abilities and background.
 
 ## 4. Nature and vulnerability
 
