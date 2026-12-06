@@ -20,16 +20,15 @@ This research was conducted with AI assistance for initial identification, sourc
 ### 12. Hatshepsut
 **Lifespan:** see [Hatshepsut](../Characters/Hatshepsut.md)
 **Date with Alekandras:** ~1340 BCE
-**Period:** New Kingdom, 18th Dynasty
 
 **Circumstances of Meeting:**
-The greatest female pharaoh, who reigned for nearly twenty years. Alekandras was her "secret advisor," helping in governance. She bore the title **God's Wife of Amun**, tied to her role in the temple of Amun-Ra in Thebes. Under his guidance and using his power, she became king around 1473 BC. Through the dual connection of being the daughter of Amun-Ra and the wife of God Amun, she acted both as the earthly embodiment of God's will and as a key figure of his cult, which made the alliance between the pharaoh and the Theban priesthood as close as possible.
+The greatest female pharaoh, who reigned for nearly twenty years. Alekandras was her "secret advisor," helping in governance. Under his guidance and using his power, she became king.
 
 **Integration into Lore:**
 Secret advisor and ally. Helped plan the expedition to Punt. The main sanctuary of her mortuary temple at **Deir el-Bahari** belongs to Amun-Ra, emphasizing her special relationship with this god.
 
 **Connection to Real Events:**
-18th Dynasty. Expedition to Punt in year 9 of her reign, construction of Deir el-Bahari temple.
+Expedition to Punt in year 9 of her reign, construction of Deir el-Bahari temple.
 
 **Sources:**
 - Heralds-Wiki: ../../herald-wiki/Characters/Hatshepsut.md
@@ -48,13 +47,10 @@ Secret advisor and ally. Helped plan the expedition to Punt. The main sanctuary 
 **Period:** Late Ptolemaic
 
 **Circumstances of Meeting:**
-Scandinavian slave who served Cleopatra VII. While still a princess, Cleopatra presented her to Alekandras (Amun-Ra) as a great sacrifice - a very valuable gift, because her unusual appearance (blonde, refined, beautiful, white-skinned) was unique in the region. The exoskeleton eats living things for energy, and Cleopatra gave her as food for the god. He could have simply consumed her. Instead, he treated her indifferently at first, then developed feelings for her.
+Cleopatra presented Iras to Alekandras (Amun-Ra) as food for the god. Instead, he developed feelings for her.
 
 **Integration into Lore:**
-Last love before hibernation. Her free northern spirit, unbroken even by slavery, captivated Alekandras — in her he saw a reflection of his own struggle for freedom of choice. She and the dragon fell in love and had an intimate relationship. Alekandras' passing from Iras's life was a great shock to her. Her love for the alien was so strong that she couldn't accept such a loss.
-
-**Connection to Real Events:**
-Alexandria, 1st century BCE. Scandinavian slave brought to the court of Ptolemy XII.
+Last love before hibernation. Her free northern spirit, unbroken even by slavery, captivated Alekandras — in her he saw a reflection of his own struggle for freedom of choice. She and the dragon fell in love and had an intimate relationship.
 
 **Sources:**
 - Heralds-Wiki: ../../herald-wiki/Characters/Iras.md
@@ -71,7 +67,7 @@ Alexandria, 1st century BCE. Scandinavian slave brought to the court of Ptolemy 
 Last pharaoh of Ancient Egypt, ruling during the critical period of independence's fall before Rome. Friend who became lover — symbol of an era's end. She knew Alekandras himself — that he is an alien, even though it was tough for her to understand; he is not exactly a god — but treated and adored him as a god because he was very strong and very smart; she respected him greatly.
 
 **Integration into Lore:**
-Her connection to goddess Isis and position as divine pharaoh make her a natural object of attention for the dragon-guardian of Amun-Ra. Their meeting became a symbol of passing eras: from ancient Egypt to Roman rule, from gods to emperors. Cleopatra gifted Iras to Alekandras, and then their relationship evolved into romance in the final years before Egypt's fall.
+Her connection to goddess Isis and position as divine pharaoh make her a natural object of attention for the dragon-guardian of Amun-Ra. Their meeting became a symbol of passing eras: from ancient Egypt to Roman rule, from gods to emperors. Their relationship evolved into romance in the final years before Egypt's fall.
 
 **Connection to Real Events:**
 Ptolemaic Kingdom, reign 51-30 BCE. Last pharaoh of Ancient Egypt, connections with Caesar and Mark Antony, suicide in 30 BCE.
