@@ -73,7 +73,7 @@
   **Intimate Connections (~3000-30 BC)**
   - Fell in love with queens, priestesses, and noblewomen
   - Notable partners: [Hatshepsut](Hatshepsut.md) (woman-pharaoh, 18th dynasty) and [Iras](Iras.md) (Cleopatra's gift, his last love before hibernation)
-  - *For complete catalog, see [Alekandras' 25 Women: Complete Reference](../Relationships/Alekandras Soulmates.md)*
+  - *See [Alekandras' 25 Women](../Relationships/Alekandras Soulmates.md)*
 
   **Hibernation Decision (~32-33 BC, two to three years before Cleopatra's death)**
   - Calculated that in ~2,000 years humanity would reach a silicon era capable of understanding his message and possibly countering the cosmic threat
