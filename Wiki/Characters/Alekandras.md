@@ -4,7 +4,7 @@
 
 - **Name:** Alekandras (WIP - probable name idea).
 - **Alias(es):** Amun-Ra.
-- **Type:** Dragon
+- **Type:** Alien
 - **Role:** Protagonist (the herald the settlement guards; "our hero" / "our herald" in the notes).
 - **Demographics (optional):** 
   - *Biological age:* ~150–170 years equivalent (natural lifespan of his species without the suit).

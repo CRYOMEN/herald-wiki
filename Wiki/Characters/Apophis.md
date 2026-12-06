@@ -4,7 +4,7 @@
 
 - **Name:** TBD.
 - **Alias(es):** Apophis (Egyptian name - the great serpent, embodiment of chaos who tries to swallow the sun every night in Egyptian mythology).
-- **Type:** Dragon.
+- **Type:** Alien.
 - **Role:** Antagonist - a rival herald who went rogue.
 - **Demographics (optional):** Age unknown. Gender: male.
 

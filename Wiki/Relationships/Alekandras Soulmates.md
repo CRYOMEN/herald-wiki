@@ -10,7 +10,7 @@ Over his 3,000-year stay in Ancient Egypt and the Mediterranean world, Alekandra
 
 ### 1. Hatshepsut
 **Lifespan:** see [Hatshepsut](../Characters/Hatshepsut.md)
-**Date with Alekandras:** ~1340 BCE
+**Date with Alekandras:** before ~1479 BCE, while she was chief queen of Thutmose II
 
 **Circumstances of Meeting:**
 The greatest female pharaoh, who reigned for nearly twenty years. Alekandras was her "secret advisor," helping in governance. Under his guidance and using his power, she became king.
@@ -32,7 +32,7 @@ Expedition to Punt in year 9 of her reign, construction of Deir el-Bahari temple
 ---
 
 ### 2. Iras
-**Lifespan:** ~68 BCE - WIP
+**Lifespan:** see [Iras](../Characters/Iras.md)
 **Date with Alekandras:** ~50-40 BCE
 **Period:** Late Ptolemaic
 
@@ -40,20 +40,20 @@ Expedition to Punt in year 9 of her reign, construction of Deir el-Bahari temple
 Cleopatra presented Iras to Alekandras (Amun-Ra) as food for the god. Instead, he developed feelings for her.
 
 **Integration into Lore:**
-Last love before hibernation. Her free northern spirit, unbroken even by slavery, captivated Alekandras — in her he saw a reflection of his own struggle for freedom of choice. She and the dragon fell in love and had an intimate relationship.
+Last love before hibernation. She and the alien fell in love and had an intimate relationship.
 
 ---
 
 ### 3. Cleopatra VII
 **Lifespan:** see [Cleopatra VII](../Characters/Cleopatra VII.md)
-**Date with Alekandras:** ~30-25 BCE
+**Date with Alekandras:** TBD
 **Period:** Before Hibernation
 
 **Circumstances of Meeting:**
-Last pharaoh of Ancient Egypt, ruling during the critical period of independence's fall before Rome. Friend who became lover — symbol of an era's end. She knew Alekandras himself — that he is an alien, even though it was tough for her to understand; he is not exactly a god — but treated and adored him as a god because he was very strong and very smart; she respected him greatly.
+Last pharaoh of Ancient Egypt, ruling during the critical period of independence's fall before Rome. She knew Alekandras himself — that he is an alien, even though it was tough for her to understand; he is not exactly a god — but treated and adored him as a god because he was very strong and very smart; she respected him greatly.
 
 **Integration into Lore:**
-Her connection to goddess Isis and position as divine pharaoh make her a natural object of attention for the dragon-guardian of Amun-Ra. Their meeting became a symbol of passing eras: from ancient Egypt to Roman rule, from gods to emperors. Their relationship evolved into romance in the final years before Egypt's fall.
+Her connection to goddess Isis and position as divine pharaoh make her a natural object of attention for Alekandras (Amun-Ra). Their meeting became a symbol of passing eras: from ancient Egypt to Roman rule, from gods to emperors.
 
 **Connection to Real Events:**
 Ptolemaic Kingdom, reign 51-30 BCE. Last pharaoh of Ancient Egypt, connections with Caesar and Mark Antony, suicide in 30 BCE.

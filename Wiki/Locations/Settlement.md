@@ -74,7 +74,7 @@ The discovery of the settlement after 2,000 years of perfect concealment raises 
 The Secret Organization successfully reverse-engineered alien technology obtained from various sources:
 
 **Possible Sources:**
-- Captured Living Suit from another Herald/dragon
+- Captured Living Suit from another Herald
 - Recovered alien spacecraft or components
 - Other alien artifacts and biotechnology
 

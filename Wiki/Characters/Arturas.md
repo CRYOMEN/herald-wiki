@@ -4,7 +4,7 @@
 
 - **Name:** Arturas (phonetic approximation; WIP).
 - **Alias(es):** King Arthur.
-- **Type:** Dragon.
+- **Type:** Alien.
 - **Role:** Herald.
 - **Demographics (optional):** Age unknown. Gender: male. Active in England, during the Middle Ages.
 
@@ -40,7 +40,7 @@
 ## 6. Abilities and equipment
 
 - **Skills:** TBD.
-- **Weapons / gear:** [Holy Grail / Gradale](../Technology/Artifacts.md) — ancient artifact from the Dragon homeworld; plans to present this to [Alekandras](Alekandras.md)
+- **Weapons / gear:** [Holy Grail / Gradale](../Technology/Artifacts.md) — ancient artifact from the [Homeworld](../Locations/Homeworld.md); plans to present this to [Alekandras](Alekandras.md)
 - **Special capabilities:** TBD.
 
 ## 7. Story usage
