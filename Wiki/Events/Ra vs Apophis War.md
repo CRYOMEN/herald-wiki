@@ -6,7 +6,7 @@ A biomech civil war fought in the Nile Valley between [Alekandras](../Characters
 
 ## Date
 
-TBD. Took place during Alekandras' time in Ancient Egypt (~3000–1070 BC), but precise dating is unresolved.
+About 2900-2100 BC; the phases are listed in Course of the War.
 
 ## Cause
 
@@ -18,6 +18,16 @@ TBD. Took place during Alekandras' time in Ancient Egypt (~3000–1070 BC), but 
 
 - **Alekandras** (Amun-Ra) and his armies of bio-engineered creatures.
 - **Apophis** and his armies of serpent monsters and other beasts — created using his own Living Suit to destroy Alekandras' work.
+
+## Course of the War
+
+| Phase | Dates | Events |
+|------|------|---------|
+| Preparation | ~2900-2700 BC | Alekandras senses approaching threat, seeks allies |
+| Phase 1 | ~2700-2600 BC | War begins, Living Suit energy depletion |
+| Lull 1 | ~2600-2400 BC | Recovery, pyramid construction |
+| Phase 2 | ~2400-2300 BC | Second wave, creation of monster army |
+| Lull 2 | ~2300-2100 BC | Prolonged peace |
 
 ## Outcome
 

@@ -84,31 +84,6 @@ Ptolemaic Kingdom, reign 51-30 BCE. Last pharaoh of Ancient Egypt, connections w
 
 ---
 
-## Connection to the War Against Apophis
-
-### War Timeline
-
-| Phase | Dates | Events | Women of This Period |
-|------|------|---------|----------------------|
-| Preparation | ~2900-2700 BCE | Alekandras senses approaching threat, seeks allies | Puabi (Sumer) |
-| Phase 1 | ~2700-2600 BCE | War begins, biosuit energy depletion | Hetepheres I |
-| Lull 1 | ~2600-2400 BCE | Recovery, pyramid construction | Merneith, Princess Neith, Priestess of Hathor, Khentkawes I, Hetaera of Memphis |
-| Phase 2 | ~2400-2300 BCE | Second wave, creation of monster army | Enheduanna |
-| Lull 2 | ~2300-2100 BCE | Prolonged peace | Sobekneferu, Snake Goddess Priestess |
-| Hyksos | ~1650-1550 BCE | Invasion, resistance | Ahhotep I |
-
-### Key Connections
-
-**Puabi (~2860 BCE)** — First foray beyond Egypt seeking allies before war. Sumer as potential source of knowledge about ancient threats.
-
-**Hetepheres I (~2790 BCE)** — Alliance with 4th Dynasty royal family to mobilize resources. "Strange golden weapons" in her trophies—Alekandras' technologies.
-
-**Enheduanna (~2220 BCE)** — Intellectual alliance during second phase of war. Sumerian wisdom as key to understanding Apophis' nature.
-
-**Ahhotep I (~1560 BCE)** — Military alliance against Hyksos as echo of war with Apophis. "Golden weapons" reappear in Egyptian queen's arsenal.
-
----
-
 ## Sources by Categories
 
 ### Egyptian Queens and Pharaohs
