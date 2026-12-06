@@ -10,4 +10,4 @@ Prefer listening over reading? Here’s an audio summary of the
 wiki. *Note: the audio is a condensed overview and may differ from the 
 full documentation.*
 
-https://github.com/user-attachments/assets/fb2ab315-791d-4c88-94ae-6944af656434
+https://github.com/user-attachments/files/35951144/wiki-summary.mp3
