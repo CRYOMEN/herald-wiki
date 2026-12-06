@@ -4,7 +4,7 @@
 
 - **Name:** Alekandras (WIP - probable name idea).
 - **Alias(es):** Amun-Ra.
-- **Type:** Dragon
+- **Type:** Alien
 - **Role:** Protagonist (the herald the settlement guards; "our hero" / "our herald" in the notes).
 - **Demographics (optional):** 
   - *Biological age:* ~150–170 years equivalent (natural lifespan of his species without the suit).
@@ -32,7 +32,7 @@
 - **Secrets or hidden need:**
   - **The Living Suit's true cost:** Without it, he would live only 150–170 years like any other member of his species. The suit grants him millennia, and the price is watching everyone he loves die.
   - **Isolation in 2070:** After waking in 2070, he does not know that the hybrid species he created survived the millennia and still exist in hiding. He believes he is completely alone: his homeworld is dying or dead, his followers are gone, and he has no idea his "children" are still out there.
-  - **Love as survival mechanism:** Over 3,000 years, he has fallen in love only ~25 times (*see [Alekandras' 25 Women](../Relationships/Alekandras Soulmates.md)*). The intervals between loves grow longer with each loss: first 5 years of grief, then 15, then 20, then 50, then 100, then 200... Each death adds weight. Each new love requires greater courage. By 2070, he carries the memory of dozens of lifetimes' worth of war, death, and lost intimacy—a burden no therapy can address.
+  - **Love as survival mechanism:** Over 3,000 years, he has rarely fallen in love (*see [Alekandras' 25 Women](../Relationships/Alekandras Soulmates.md)*). Each death adds weight. Each new love requires greater courage. By 2070, he carries the memory of dozens of lifetimes' worth of war, death, and lost intimacy—a burden no therapy can address.
   - **Accidental discovery:** He learned of the suit's [special energy recharge](../Technology/Alien Tech.md#13-capabilities) when he fell in love with his first Egyptian partner: intense physical and emotional intimacy gave the suit a small trickle of this energy, observed only when the feeling is mutual. It came as a great surprise, since he had not known the suit had such a capability.
 - **Notable habits:** TBD.
 
@@ -71,9 +71,9 @@
   - See [Ra vs Apophis War](../Events/Ra vs Apophis War.md) for the full account. The war drained his special energy to critically low levels.
 
   **Intimate Connections (~3000-30 BC)**
-  - Fell in love approximately 25 times over 3,000 years with queens, priestesses, and noblewomen
+  - Fell in love with queens, priestesses, and noblewomen
   - Notable partners: [Hatshepsut](Hatshepsut.md) (woman-pharaoh, 18th dynasty) and [Iras](Iras.md) (Cleopatra's gift, his last love before hibernation)
-  - *For complete catalog, see [Alekandras' 25 Women: Complete Reference](../Relationships/Alekandras Soulmates.md)*
+  - *See [Alekandras' 25 Women](../Relationships/Alekandras Soulmates.md)*
 
   **Hibernation Decision (~32-33 BC, two to three years before Cleopatra's death)**
   - Calculated that in ~2,000 years humanity would reach a silicon era capable of understanding his message and possibly countering the cosmic threat

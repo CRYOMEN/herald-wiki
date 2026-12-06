@@ -48,7 +48,7 @@ Outside science looks strong and blind at the same time to settlement residents.
 
 Young people feel this contrast especially sharply after studying outside. There, dragons are creature designs, beastfolk are a mythological motif, ancient gods are a cultural symbol, and extraterrestrial life is an open question. At home, all of this returns to reality: to beings they can meet, to the object beneath the settlement, to family stories, and to technologies that support the hidden city every day.
 
-This culture makes residents modern, closed, and internally confident. They live in 2070, use AI, medicine, documents, and outside education, but at the same time they belong to a system that preserves an entire hidden layer of the world: beastfolk, extraterrestrial heritage, distorted human memory, and the sleeping dragon beneath the settlement.
+This culture makes residents modern, closed, and internally confident. They live in 2070, use AI, medicine, documents, and outside education, but at the same time they belong to a system that preserves an entire hidden layer of the world: beastfolk, extraterrestrial heritage, distorted human memory, and the sleeping alien beneath the settlement.
 
 A beastfolk individual in this culture does not have to "reward" a human according to human rules. He takes, holds, protects, punishes, releases, or passes onward by his own will and by the logic of his status. His generosity is possible, but it is perceived as a manifestation of strength, favor, or ownership, not as an equal exchange.
 

@@ -52,8 +52,7 @@
 - **Skills:** Combat (tooth and claw); fast movement on all fours or upright; keen senses of vision, hearing, and smell to track prey or detect threats. Intuitive understanding of human emotions and power dynamics.
 - **Weapons / gear:** Natural weapons — sharp claws, fangs, heavy tail. Rarely uses weapons or tools.
 - **Special capabilities:**
-  - **Telekinesis** (innate): Can displace matter in space. This is a unique ability that no one else possesses. Requires very high mental concentration and effort. He prefers brute force over this ability. Does not like being seen in this state.
-  - **[Afalinas](../Factions/Afalinas.md) sense**: Can intuitively sense the subtle nature of [afalinas](../Factions/Afalinas.md). Telekinesis and afalinas sense are the only things he has discovered about his past self.
+  - **Telekinesis** (innate): Can displace matter in space. This is a unique ability that no one else possesses. Requires very high mental concentration and effort. He prefers brute force over this ability. Does not like being seen in this state. Telekinesis is the only thing he has discovered about his past self.
   - See [Bestiary](Bestiary.md) for general hybrid traits.
 
 ## 7. Story usage
